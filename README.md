@@ -3,9 +3,11 @@
 Sends a picture or a video to a virtual camera on Windows, so apps that use a
 webcam can show it. The camera appears in those apps as **FeedCam Camera**.
 
-![FeedCam in the light theme](screenshots/light.png)
+![FeedCam's main window](screenshots/dark.png)
 
-![Playing a video in the dark theme](screenshots/dark.png)
+| Loading screen | Light theme |
+| --- | --- |
+| ![The loading screen](screenshots/loading.png) | ![The light theme](screenshots/light.png) |
 
 ## Features
 
@@ -13,8 +15,11 @@ webcam can show it. The camera appears in those apps as **FeedCam Camera**.
 - 16:9, 4:3, 1:1 and 9:16 output, at 15, 30 or 60 fps
 - Fit, Fill or Stretch, zoom, pan, rotate, mirror and flip
 - Brightness, contrast and saturation
+- Type an exact value for any slider
+- Dark and light themes
 - Start and stop the camera at any time
-- Updates itself from this repository
+- Updates itself from this repository, when it opens
+- Support and Repair buttons
 
 ## Install
 
